@@ -1,7 +1,7 @@
 from dataclasses import dataclass
 from typing import FrozenSet
 
-from model import ChannelType
+from model.ChannelType import ChannelType
 
 
 @dataclass(frozen=True)
